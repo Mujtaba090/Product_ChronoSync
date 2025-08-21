@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoSync - Smart Timekeeping</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__logo">
+                <i class="fas fa-clock"></i>
+                <span>ChronoSync</span>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#features" class="nav__link">Features</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Reviews</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#pricing" class="nav__link">Pricing</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container grid">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        The Future of <span class="gradient-text">Smart Timekeeping</span>
+                    </h1>
+                    <p class="hero__description">
+                        Experience the next generation of wearable technology with advanced health monitoring and seamless connectivity.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#pricing" class="button button--primary">
+                            <i class="fas fa-shopping-cart"></i>
+                            Get Started
+                        </a>
+                        <a href="#features" class="button button--secondary">
+                            <i class="fas fa-play"></i>
+                            Watch Demo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero__image">
+                    <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="ChronoSync Smartwatch" class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features section" id="features">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Why Choose ChronoSync?</h2>
+                    <p class="section__subtitle">Discover the features that make ChronoSync the ultimate smartwatch experience</p>
+                </div>
+                
+                <div class="features__container grid">
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-heart-pulse"></i>
+                        </div>
+                        <h3 class="feature__title">Advanced Health Monitoring</h3>
+                        <p class="feature__description">
+                            Track heart rate, blood oxygen, sleep quality, and stress levels with medical-grade accuracy.
+                        </p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h3 class="feature__title">Seamless Connectivity</h3>
+                        <p class="feature__description">
+                            Stay connected with Bluetooth 5.0, WiFi, and cellular options for ultimate convenience.
+                        </p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-battery-full"></i>
+                        </div>
+                        <h3 class="feature__title">Extended Battery Life</h3>
+                        <p class="feature__description">
+                            Enjoy up to 7 days of battery life on a single charge with fast charging technology.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">What Our Users Say</h2>
+                    <p class="section__subtitle">Real experiences from ChronoSync users around the world</p>
+                </div>
+                
+                <div class="testimonials__container grid">
+                    <div class="testimonial__card">
+                        <div class="testimonial__content">
+                            <div class="testimonial__stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial__text">
+                                "ChronoSync has completely transformed my fitness routine. The health insights are incredibly accurate!"
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <img src="https://m.media-amazon.com/images/M/MV5BOTU1M2NlY2MtNzUxMC00M2RmLWFjNzItOTU5NmYwOTU3Y2VkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Sarah Johnson" class="testimonial__avatar">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Sarah Johnson</h4>
+                                <span class="testimonial__role">Fitness Trainer</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <div class="testimonial__content">
+                            <div class="testimonial__stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <p class="testimonial__text">
+                                "As a busy professional, I need reliable connectivity. ChronoSync keeps me connected while looking stylish!"
+                            </p>
+                        </div>
+                        <div class="testimonial__author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="Michael Chen" class="testimonial__avatar">
+                            <div class="testimonial__info">
+                                <h4 class="testimonial__name">Michael Chen</h4>
+                                <span class="testimonial__role">Software Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing section" id="pricing">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Choose Your Plan</h2>
+                    <p class="section__subtitle">Select the perfect ChronoSync package for your lifestyle</p>
+                </div>
+                
+                <div class="pricing__container grid">
+                    <div class="pricing__card">
+                        <h3 class="pricing__title">Starter</h3>
+                        <div class="pricing__price">
+                            <span class="pricing__currency">RS</span>
+                            <span class="pricing__amount">1999</span>
+                            <span class="pricing__period">/month</span>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Basic Health Tracking</li>
+                            <li><i class="fas fa-check"></i> Bluetooth Connectivity</li>
+                            <li><i class="fas fa-check"></i> 3-Day Battery Life</li>
+                        </ul>
+                        <a href="#" class="button button--outline">Get Started</a>
+                    </div>
+                    
+                    <div class="pricing__card pricing__card--featured">
+                        <div class="pricing__badge">Most Popular</div>
+                        <h3 class="pricing__title">Pro</h3>
+                        <div class="pricing__price">
+                            <span class="pricing__currency">RS</span>
+                            <span class="pricing__amount">2999</span>
+                            <span class="pricing__period">/month</span>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> Advanced Health Monitoring</li>
+                            <li><i class="fas fa-check"></i> WiFi & Cellular</li>
+                            <li><i class="fas fa-check"></i> 7-Day Battery Life</li>
+                            <li><i class="fas fa-check"></i> GPS Tracking</li>
+                        </ul>
+                        <a href="#" class="button button--primary">Get Started</a>
+                    </div>
+                    
+                    <div class="pricing__card">
+                        <h3 class="pricing__title">Premium</h3>
+                        <div class="pricing__price">
+                            <span class="pricing__currency">RS</span>
+                            <span class="pricing__amount">3999</span>
+                            <span class="pricing__period">/month</span>
+                        </div>
+                        <ul class="pricing__features">
+                            <li><i class="fas fa-check"></i> All Pro Features</li>
+                            <li><i class="fas fa-check"></i> Premium Materials</li>
+                            <li><i class="fas fa-check"></i> Extended Warranty</li>
+                            <li><i class="fas fa-check"></i> Priority Support</li>
+                        </ul>
+                        <a href="#" class="button button--outline">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta section">
+            <div class="container">
+                <div class="cta__container">
+                    <div class="cta__content">
+                        <h2 class="cta__title">Ready to Transform Your Time?</h2>
+                        <p class="cta__description">
+                            Join thousands of users who have already upgraded their lifestyle with ChronoSync. Limited time offer - get 20% off your first order!
+                        </p>
+                        <div class="cta__buttons">
+                            <a href="#pricing" class="button button--primary button--large">
+                                <i class="fas fa-rocket"></i>
+                                Start Your Journey
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__container grid">
+                <div class="footer__content">
+                    <div class="footer__logo">
+                        <i class="fas fa-clock"></i>
+                        <span>ChronoSync</span>
+                    </div>
+                    <p class="footer__description">
+                        Revolutionizing smart timekeeping with cutting-edge technology and elegant design.
+                    </p>
+                </div>
+                
+                <div class="footer__content">
+                    <h3 class="footer__title">Contact</h3>
+                    <ul class="footer__links">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@chronosync.com" class="footer__link">info@chronosync.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+92-72-4525896" class="footer__link">+92 72 4525896</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__copy">
+                    <p>&copy; 2025 ChronoSync. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
