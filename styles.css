@@ -1,6 +1,6 @@
-/* ===== CSS VARIABLES ===== */
+
 :root {
-    /* Colors */
+
     --primary-color: #6366f1;
     --primary-color-light: #818cf8;
     --primary-color-dark: #4f46e5;
@@ -15,8 +15,7 @@
     --border-color: #e5e7eb;
     --shadow-color: rgba(0, 0, 0, 0.1);
     --shadow-color-dark: rgba(0, 0, 0, 0.15);
-    
-    /* Typography */
+
     --body-font: 'Inter', sans-serif;
     --biggest-font-size: 3.5rem;
     --bigger-font-size: 2.25rem;
@@ -27,8 +26,7 @@
     --normal-font-size: 1rem;
     --small-font-size: 0.875rem;
     --smaller-font-size: 0.75rem;
-    
-    /* Font weight */
+
     --font-light: 300;
     --font-normal: 400;
     --font-medium: 500;
@@ -36,22 +34,19 @@
     --font-bold: 700;
     --font-extra-bold: 800;
     
-    /* Spacing */
     --header-height: 4rem;
     --section-padding: 6rem 0;
     --container-padding: 0 1rem;
-    
-    /* Z-index */
+
     --z-tooltip: 10;
     --z-fixed: 100;
     --z-modal: 1000;
     
-    /* Transitions */
     --transition: all 0.3s ease;
     --transition-slow: all 0.5s ease;
 }
 
-/* ===== BASE ===== */
+
 * {
     margin: 0;
     padding: 0;
@@ -94,7 +89,6 @@ button {
     font-family: inherit;
 }
 
-/* ===== REUSABLE CSS CLASSES ===== */
 .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -142,7 +136,7 @@ button {
     margin: 0 auto;
 }
 
-/* ===== BUTTONS ===== */
+
 .button {
     display: inline-flex;
     align-items: center;
@@ -197,7 +191,6 @@ button {
     min-width: 180px;
 }
 
-/* ===== HEADER ===== */
 .header {
     position: fixed;
     top: 0;
@@ -277,7 +270,6 @@ button {
     color: var(--text-color);
 }
 
-/* ===== HERO SECTION ===== */
 .hero {
     padding-top: calc(var(--header-height) + 2rem);
     background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
@@ -340,7 +332,7 @@ button {
     box-shadow: 0 30px 60px var(--shadow-color-dark);
 }
 
-/* ===== FEATURES SECTION ===== */
+
 .features {
     background-color: var(--white-color);
 }
@@ -390,7 +382,6 @@ button {
     line-height: 1.7;
 }
 
-/* ===== TESTIMONIALS SECTION ===== */
 .testimonials {
     background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
 }
@@ -452,7 +443,7 @@ button {
     color: var(--text-color-light);
 }
 
-/* ===== PRICING SECTION ===== */
+
 .pricing {
     background-color: var(--white-color);
 }
@@ -545,7 +536,7 @@ button {
     font-size: 0.875rem;
 }
 
-/* ===== CTA SECTION ===== */
+
 .cta {
     background: linear-gradient(135deg, var(--primary-color), var(--primary-color-dark));
     color: var(--white-color);
@@ -577,7 +568,6 @@ button {
     flex-wrap: wrap;
 }
 
-/* ===== FOOTER ===== */
 .footer {
     background-color: var(--text-color);
     color: var(--white-color);
@@ -640,7 +630,7 @@ button {
     color: var(--text-color-lighter);
 }
 
-/* ===== SCROLL UP BUTTON ===== */
+
 .scrollup {
     position: fixed;
     right: 1rem;
@@ -668,7 +658,6 @@ button {
     bottom: 3rem;
 }
 
-/* ===== RESPONSIVE DESIGN ===== */
 @media screen and (max-width: 1024px) {
     .container {
         margin-left: 1.5rem;
@@ -807,7 +796,6 @@ button {
     }
 }
 
-/* ===== ANIMATIONS ===== */
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -852,7 +840,7 @@ button {
     }
 }
 
-/* Apply animations to elements */
+
 .feature__card,
 .testimonial__card,
 .pricing__card {
@@ -867,32 +855,28 @@ button {
     animation: fadeInRight 0.8s ease-out;
 }
 
-/* Smooth scroll behavior */
 html {
     scroll-behavior: smooth;
 }
 
-/* Hover effects for interactive elements */
 .nav__link,
 .footer__link,
 .button {
     transition: var(--transition);
 }
 
-/* Focus states for accessibility */
 .button:focus,
 .nav__link:focus {
     outline: 2px solid var(--primary-color);
     outline-offset: 2px;
 }
 
-/* Loading states */
+
 .button:disabled {
     opacity: 0.6;
     cursor: not-allowed;
 }
 
-/* Custom scrollbar */
 ::-webkit-scrollbar {
     width: 8px;
 }

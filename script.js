@@ -1,31 +1,29 @@
-/* ===== MOBILE NAVIGATION ===== */
+
 const navMenu = document.getElementById('nav-menu'),
       navToggle = document.getElementById('nav-toggle'),
       navClose = document.getElementById('nav-close'),
       navLinks = document.querySelectorAll('.nav__link');
 
-/* Show menu */
 if (navToggle) {
     navToggle.addEventListener('click', () => {
         navMenu.classList.add('show-menu');
     });
 }
 
-/* Hide menu */
+
 if (navClose) {
     navClose.addEventListener('click', () => {
         navMenu.classList.remove('show-menu');
     });
 }
 
-/* Remove menu mobile when clicking on nav links */
+
 navLinks.forEach(link => {
     link.addEventListener('click', () => {
         navMenu.classList.remove('show-menu');
     });
 });
 
-/* ===== SCROLL SECTIONS ACTIVE LINK ===== */
 const sections = document.querySelectorAll('section[id]');
 
 function scrollActive() {
@@ -49,7 +47,7 @@ function scrollActive() {
 
 window.addEventListener('scroll', scrollActive);
 
-/* ===== HEADER SCROLL EFFECT ===== */
+
 const header = document.getElementById('header');
 
 function scrollHeader() {
@@ -62,7 +60,6 @@ function scrollHeader() {
 
 window.addEventListener('scroll', scrollHeader);
 
-/* ===== SCROLL UP BUTTON ===== */
 const scrollUp = document.getElementById('scroll-up');
 
 function scrollUpFunction() {
@@ -75,7 +72,7 @@ function scrollUpFunction() {
 
 window.addEventListener('scroll', scrollUpFunction);
 
-/* ===== SMOOTH SCROLLING FOR ANCHOR LINKS ===== */
+
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -94,7 +91,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-/* ===== SCROLL REVEAL ANIMATIONS ===== */
+
 function revealOnScroll() {
     const elements = document.querySelectorAll('.feature__card, .testimonial__card, .pricing__card');
     
@@ -111,11 +108,11 @@ function revealOnScroll() {
     });
 }
 
-// Initialize scroll reveal
+
 window.addEventListener('scroll', revealOnScroll);
 window.addEventListener('load', revealOnScroll);
 
-/* ===== INTERSECTION OBSERVER FOR ANIMATIONS ===== */
+
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
@@ -130,7 +127,7 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-// Observe elements for animation
+
 document.addEventListener('DOMContentLoaded', () => {
     const animatedElements = document.querySelectorAll('.feature__card, .testimonial__card, .pricing__card');
     
@@ -142,7 +139,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 });
 
-/* ===== PARALLAX EFFECT FOR HERO SECTION ===== */
+
 function parallaxEffect() {
     const scrolled = window.pageYOffset;
     const heroImage = document.querySelector('.hero__image');
@@ -155,7 +152,7 @@ function parallaxEffect() {
 
 window.addEventListener('scroll', parallaxEffect);
 
-/* ===== COUNTER ANIMATION ===== */
+
 function animateCounters() {
     const counters = document.querySelectorAll('.hero__stat-number');
     
@@ -178,7 +175,7 @@ function animateCounters() {
     });
 }
 
-/* ===== FORM VALIDATION (if forms are added later) ===== */
+
 function validateForm(form) {
     const inputs = form.querySelectorAll('input[required], textarea[required]');
     let isValid = true;
@@ -195,7 +192,7 @@ function validateForm(form) {
     return isValid;
 }
 
-/* ===== LAZY LOADING FOR IMAGES ===== */
+
 function lazyLoadImages() {
     const images = document.querySelectorAll('img[data-src]');
     
@@ -213,7 +210,7 @@ function lazyLoadImages() {
     images.forEach(img => imageObserver.observe(img));
 }
 
-/* ===== MOBILE MENU CLOSE ON OUTSIDE CLICK ===== */
+
 document.addEventListener('click', (e) => {
     if (navMenu && navMenu.classList.contains('show-menu')) {
         if (!navMenu.contains(e.target) && !navToggle.contains(e.target)) {
@@ -222,14 +219,13 @@ document.addEventListener('click', (e) => {
     }
 });
 
-/* ===== KEYBOARD NAVIGATION ===== */
+
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && navMenu && navMenu.classList.contains('show-menu')) {
         navMenu.classList.remove('show-menu');
     }
 });
 
-/* ===== PERFORMANCE OPTIMIZATION ===== */
 function debounce(func, wait) {
     let timeout;
     return function executedFunction(...args) {
@@ -242,7 +238,6 @@ function debounce(func, wait) {
     };
 }
 
-// Debounce scroll events for better performance
 const debouncedScrollHandler = debounce(() => {
     scrollActive();
     scrollHeader();
@@ -252,10 +247,9 @@ const debouncedScrollHandler = debounce(() => {
 
 window.addEventListener('scroll', debouncedScrollHandler);
 
-/* ===== ACCESSIBILITY IMPROVEMENTS ===== */
 function improveAccessibility() {
     try {
-        // Add skip to main content link
+
         const skipLink = document.createElement('a');
         skipLink.href = '#main';
         skipLink.textContent = 'Skip to main content';
@@ -283,8 +277,7 @@ function improveAccessibility() {
         if (document.body) {
             document.body.insertBefore(skipLink, document.body.firstChild);
         }
-        
-        // Add main landmark
+
         const main = document.querySelector('main');
         if (main && !main.id) {
             main.id = 'main';
@@ -294,70 +287,59 @@ function improveAccessibility() {
     }
 }
 
-/* ===== INITIALIZE ALL FUNCTIONALITY ===== */
 document.addEventListener('DOMContentLoaded', () => {
     try {
         improveAccessibility();
         lazyLoadImages();
         
-        // Add loading animation
+
         if (document.body) {
             document.body.classList.add('loaded');
         }
-        
-        // Initialize any additional features
+
         console.log('ChronoSync Landing Page Loaded Successfully! 🚀');
     } catch (error) {
         console.error('Error during page initialization:', error);
     }
 });
 
-/* ===== ERROR HANDLING ===== */
+
 window.addEventListener('error', (e) => {
     console.error('Page Error:', e.error);
 });
 
-/* ===== RESIZE HANDLER ===== */
 let resizeTimer;
 window.addEventListener('resize', () => {
     clearTimeout(resizeTimer);
     resizeTimer = setTimeout(() => {
-        // Handle resize events
         if (window.innerWidth > 768 && navMenu) {
             navMenu.classList.remove('show-menu');
         }
     }, 250);
 });
 
-/* ===== TOUCH SUPPORT FOR MOBILE ===== */
+
 if ('ontouchstart' in window) {
     document.body.classList.add('touch-device');
     
-    // Add touch-specific event handlers if needed
+
     document.addEventListener('touchstart', () => {}, {passive: true});
 }
 
-/* ===== SERVICE WORKER REGISTRATION (for PWA features) ===== */
 if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-        // Register service worker for offline functionality
-        // navigator.serviceWorker.register('/sw.js');
+    window.addEventListener('load', () => { 
     });
 }
 
-/* ===== ANALYTICS AND TRACKING (placeholder) ===== */
+
 function trackEvent(eventName, eventData = {}) {
-    // Placeholder for analytics tracking
+
     console.log('Event tracked:', eventName, eventData);
-    
-    // Example: track button clicks
-    if (eventName === 'button_click') {
-        // Send to analytics service
-        // gtag('event', 'click', { event_category: 'button', event_label: eventData.label });
+    if (eventName === 'button_click') {  
     }
 }
 
-// Track CTA button clicks
+
 document.addEventListener('click', (e) => {
     if (e.target.closest('.button')) {
         const button = e.target.closest('.button');
@@ -366,7 +348,7 @@ document.addEventListener('click', (e) => {
     }
 });
 
-/* ===== PERFORMANCE MONITORING ===== */
+
 function measurePerformance() {
     if ('performance' in window) {
         window.addEventListener('load', () => {
